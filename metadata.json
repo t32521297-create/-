@@ -1,0 +1,6 @@
+{
+  "name": "РУБЕЖ: Стратис",
+  "description": "Тактический мобильный 3D-шутер в духе Arma 3 с полным арсеналом оружия, реалистичной баллистикой и сетевой игрой с друзьями.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
